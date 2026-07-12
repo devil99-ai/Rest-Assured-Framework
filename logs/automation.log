@@ -1,0 +1,5 @@
+17:19:08.820 [main] INFO  test.userTest - ****** deleting user ********
+17:21:24.991 [main] INFO  test.userTest - ****** deleting user ********
+17:21:55.224 [main] INFO  test.userTest - ****** updating user info ********
+17:21:55.226 [main] INFO  test.userTest - ****** updated user info ********
+17:21:59.532 [main] INFO  test.userTest - ******validated updated user info ********

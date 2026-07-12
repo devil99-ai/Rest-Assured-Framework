@@ -1,0 +1,68 @@
+09:29:04.947 [main] INFO  test.userTest - ******* Creating user *********
+09:29:12.088 [main] INFO  test.userTest - ******* User created ********
+09:29:12.097 [main] INFO  test.userTest - ******* Reading user info ********
+09:29:13.920 [main] INFO  test.userTest - ******* received user info ********
+09:29:13.942 [main] INFO  test.userTest - ****** updating user info ********
+09:29:13.948 [main] INFO  test.userTest - ****** updated user info ********
+09:29:17.292 [main] INFO  test.userTest - ******validated updated user info ********
+09:29:17.299 [main] INFO  test.userTest - ****** deleting user ********
+09:29:19.167 [main] INFO  test.userTest - ****** user deleted ********
+09:38:36.109 [main] INFO  test.userTest - ******* Creating user *********
+09:38:39.057 [main] INFO  test.userTest - ******* User created ********
+09:38:39.066 [main] INFO  test.userTest - ******* Reading user info ********
+09:38:40.571 [main] INFO  test.userTest - ******* received user info ********
+09:38:40.581 [main] INFO  test.userTest - ****** updating user info ********
+09:38:40.585 [main] INFO  test.userTest - ****** updated user info ********
+09:38:43.206 [main] INFO  test.userTest - ******validated updated user info ********
+09:38:43.210 [main] INFO  test.userTest - ****** deleting user ********
+09:38:44.681 [main] INFO  test.userTest - ****** user deleted ********
+09:40:01.679 [main] INFO  test.userTest - ******* Creating user *********
+09:40:04.740 [main] INFO  test.userTest - ******* User created ********
+09:40:04.755 [main] INFO  test.userTest - ******* Reading user info ********
+09:40:06.080 [main] INFO  test.userTest - ******* received user info ********
+09:40:06.099 [main] INFO  test.userTest - ****** updating user info ********
+09:40:06.102 [main] INFO  test.userTest - ****** updated user info ********
+09:40:08.923 [main] INFO  test.userTest - ******validated updated user info ********
+09:40:08.942 [main] INFO  test.userTest - ****** deleting user ********
+09:40:10.274 [main] INFO  test.userTest - ****** user deleted ********
+09:40:52.908 [main] INFO  test.userTest - ******* Creating user *********
+09:40:55.809 [main] INFO  test.userTest - ******* User created ********
+09:40:55.819 [main] INFO  test.userTest - ******* Reading user info ********
+09:40:57.153 [main] INFO  test.userTest - ******* received user info ********
+09:40:57.159 [main] INFO  test.userTest - ****** updating user info ********
+09:40:57.162 [main] INFO  test.userTest - ****** updated user info ********
+09:40:59.796 [main] INFO  test.userTest - ******validated updated user info ********
+09:40:59.799 [main] INFO  test.userTest - ****** deleting user ********
+09:41:01.043 [main] INFO  test.userTest - ****** user deleted ********
+11:34:36.862 [main] INFO  test.userTest - ******* Creating user *********
+11:34:40.327 [main] INFO  test.userTest - ******* User created ********
+11:34:40.335 [main] INFO  test.userTest - ******* Reading user info ********
+11:34:41.671 [main] INFO  test.userTest - ******* received user info ********
+11:34:41.673 [main] INFO  test.userTest - ****** updating user info ********
+11:34:41.673 [main] INFO  test.userTest - ****** updated user info ********
+11:34:41.676 [main] INFO  test.userTest - ****** deleting user ********
+11:35:22.902 [main] INFO  test.userTest - ******* Creating user *********
+11:35:25.863 [main] INFO  test.userTest - ******* User created ********
+11:35:25.892 [main] INFO  test.userTest - ******* Reading user info ********
+11:35:27.286 [main] INFO  test.userTest - ******* received user info ********
+11:35:27.296 [main] INFO  test.userTest - ****** updating user info ********
+11:35:27.298 [main] INFO  test.userTest - ****** updated user info ********
+11:35:30.187 [main] INFO  test.userTest - ******validated updated user info ********
+11:35:30.198 [main] INFO  test.userTest - ****** deleting user ********
+11:56:57.535 [main] INFO  test.userTest - ******* Creating user *********
+11:57:00.645 [main] INFO  test.userTest - ******* User created ********
+11:57:00.649 [main] INFO  test.userTest - ******* Reading user info ********
+11:57:01.970 [main] INFO  test.userTest - ******* received user info ********
+11:57:01.977 [main] INFO  test.userTest - ****** updating user info ********
+11:57:01.979 [main] INFO  test.userTest - ****** updated user info ********
+11:57:04.642 [main] INFO  test.userTest - ******validated updated user info ********
+11:57:04.647 [main] INFO  test.userTest - ****** deleting user ********
+12:42:18.545 [main] INFO  test.userTest - ******* Creating user *********
+12:42:21.511 [main] INFO  test.userTest - ******* User created ********
+12:42:21.520 [main] INFO  test.userTest - ******* Reading user info ********
+12:42:22.768 [main] INFO  test.userTest - ******* received user info ********
+12:42:22.769 [main] INFO  test.userTest - ****** updating user info ********
+12:42:22.770 [main] INFO  test.userTest - ****** updated user info ********
+12:42:25.217 [main] INFO  test.userTest - ******validated updated user info ********
+12:42:25.220 [main] INFO  test.userTest - ****** deleting user ********
+17:17:49.290 [main] INFO  test.userTest - ****** deleting user ********
