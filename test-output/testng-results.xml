@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-15T10:05:43 IST" name="UserSuite" finished-at="2026-07-15T10:06:01 IST" duration-ms="18626">
+  <suite started-at="2026-07-15T10:23:54 IST" name="UserSuite" finished-at="2026-07-15T10:24:11 IST" duration-ms="16542">
     <groups>
     </groups>
-    <test started-at="2026-07-15T10:05:43 IST" name="UserTest" finished-at="2026-07-15T10:06:01 IST" duration-ms="18626">
+    <test started-at="2026-07-15T10:23:54 IST" name="UserTest" finished-at="2026-07-15T10:24:11 IST" duration-ms="16542">
       <class name="test.DDTests">
-        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:44 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:05:47 IST" duration-ms="3228" status="PASS">
+        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:23:55 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:23:58 IST" duration-ms="2758" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -48,7 +48,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestPostuser -->
-        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:47 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:05:48 IST" duration-ms="1255" status="PASS">
+        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:23:58 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:23:59 IST" duration-ms="1248" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -89,7 +89,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestPostuser -->
-        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:48 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:05:49 IST" duration-ms="1256" status="PASS">
+        <test-method signature="TestPostuser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:23:59 IST" name="TestPostuser" data-provider="Data" finished-at="2026-07-15T10:24:01 IST" duration-ms="1277" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -130,7 +130,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestPostuser -->
-        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:50 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:05:51 IST" duration-ms="1305" status="PASS">
+        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:24:01 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:24:02 IST" duration-ms="1281" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -141,7 +141,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestDeleteuser -->
-        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:51 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:05:52 IST" duration-ms="1249" status="PASS">
+        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:24:02 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:24:03 IST" duration-ms="1258" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -152,7 +152,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestDeleteuser -->
-        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@93cf163]" started-at="2026-07-15T10:05:52 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:05:53 IST" duration-ms="1251" status="PASS">
+        <test-method signature="TestDeleteuser(java.lang.String)[pri:2, instance:test.DDTests@7203c7ff]" started-at="2026-07-15T10:24:03 IST" name="TestDeleteuser" data-provider="usernames" finished-at="2026-07-15T10:24:04 IST" duration-ms="1248" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -165,23 +165,23 @@
         </test-method> <!-- TestDeleteuser -->
       </class> <!-- test.DDTests -->
       <class name="test.userTest">
-        <test-method is-config="true" signature="setupData()[pri:0, instance:test.userTest@5ef6ae06]" started-at="2026-07-15T10:05:53 IST" name="setupData" finished-at="2026-07-15T10:05:53 IST" duration-ms="133" status="PASS">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:test.userTest@6e35bc3d]" started-at="2026-07-15T10:24:04 IST" name="setupData" finished-at="2026-07-15T10:24:05 IST" duration-ms="104" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupData -->
-        <test-method signature="testPostUser()[pri:1, instance:test.userTest@5ef6ae06]" started-at="2026-07-15T10:05:53 IST" name="testPostUser" finished-at="2026-07-15T10:05:55 IST" duration-ms="1251" status="PASS">
+        <test-method signature="testPostUser()[pri:1, instance:test.userTest@6e35bc3d]" started-at="2026-07-15T10:24:05 IST" name="testPostUser" finished-at="2026-07-15T10:24:06 IST" duration-ms="1250" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPostUser -->
-        <test-method signature="testGetUser()[pri:2, instance:test.userTest@5ef6ae06]" started-at="2026-07-15T10:05:55 IST" name="testGetUser" finished-at="2026-07-15T10:05:56 IST" duration-ms="1249" status="PASS">
+        <test-method signature="testGetUser()[pri:2, instance:test.userTest@6e35bc3d]" started-at="2026-07-15T10:24:06 IST" name="testGetUser" finished-at="2026-07-15T10:24:07 IST" duration-ms="1285" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetUser -->
-        <test-method signature="testUpdateUser()[pri:3, instance:test.userTest@5ef6ae06]" started-at="2026-07-15T10:05:56 IST" name="testUpdateUser" finished-at="2026-07-15T10:06:00 IST" duration-ms="3932" status="PASS">
+        <test-method signature="testUpdateUser()[pri:3, instance:test.userTest@6e35bc3d]" started-at="2026-07-15T10:24:07 IST" name="testUpdateUser" finished-at="2026-07-15T10:24:10 IST" duration-ms="2564" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testUpdateUser -->
-        <test-method signature="testDeleteUserByName()[pri:4, instance:test.userTest@5ef6ae06]" started-at="2026-07-15T10:06:00 IST" name="testDeleteUserByName" finished-at="2026-07-15T10:06:01 IST" duration-ms="1285" status="PASS">
+        <test-method signature="testDeleteUserByName()[pri:4, instance:test.userTest@6e35bc3d]" started-at="2026-07-15T10:24:10 IST" name="testDeleteUserByName" finished-at="2026-07-15T10:24:11 IST" duration-ms="1270" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testDeleteUserByName -->

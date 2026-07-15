@@ -1,0 +1,21 @@
+10:23:55.785 [main] INFO  test.DDTests - ******* Creating user *********
+10:23:58.515 [main] INFO  test.DDTests - ******* Created user *********
+10:23:58.526 [main] INFO  test.DDTests - ******* Creating user *********
+10:23:59.772 [main] INFO  test.DDTests - ******* Created user *********
+10:23:59.776 [main] INFO  test.DDTests - ******* Creating user *********
+10:24:01.052 [main] INFO  test.DDTests - ******* Created user *********
+10:24:01.130 [main] INFO  test.DDTests - ******* Deleting user *********
+10:24:02.410 [main] INFO  test.DDTests - ******* Deleted user *********
+10:24:02.412 [main] INFO  test.DDTests - ******* Deleting user *********
+10:24:03.668 [main] INFO  test.DDTests - ******* Deleted user *********
+10:24:03.671 [main] INFO  test.DDTests - ******* Deleting user *********
+10:24:04.918 [main] INFO  test.DDTests - ******* Deleted user *********
+10:24:05.028 [main] INFO  test.userTest - ******* Creating user *********
+10:24:06.277 [main] INFO  test.userTest - ******* User created ********
+10:24:06.280 [main] INFO  test.userTest - ******* Reading user info ********
+10:24:07.563 [main] INFO  test.userTest - ******* received user info ********
+10:24:07.568 [main] INFO  test.userTest - ****** updating user info ********
+10:24:07.570 [main] INFO  test.userTest - ****** updated user info ********
+10:24:10.131 [main] INFO  test.userTest - ******validated updated user info ********
+10:24:10.136 [main] INFO  test.userTest - ****** deleting user ********
+10:24:11.404 [main] INFO  test.userTest - ****** user deleted ********
