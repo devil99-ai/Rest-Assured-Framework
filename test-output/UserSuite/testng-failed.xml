@@ -6,13 +6,12 @@
   </listeners>
   <test thread-count="5" name="UserTest(failed)">
     <classes>
-      <class name="test.userTest">
+      <class name="test.DDTests">
         <methods>
-          <include name="testUpdateUser"/>
-          <include name="setupData"/>
-          <include name="testDeleteUserByName"/>
+          <include name="TestDeleteuser"/>
+          <include name="TestPostuser"/>
         </methods>
-      </class> <!-- test.userTest -->
+      </class> <!-- test.DDTests -->
     </classes>
   </test> <!-- UserTest(failed) -->
 </suite> <!-- Failed suite [UserSuite] -->

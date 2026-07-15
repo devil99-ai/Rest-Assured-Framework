@@ -48,6 +48,7 @@ public class UserEndpoint2 {
 	
 	public static Response deleteUser(String username){
 		String url=	getURL().getString("delete_url");
+		System.out.println(url);
 		Response response=given().pathParam("username", username)
 		.when()
 		.delete(url);

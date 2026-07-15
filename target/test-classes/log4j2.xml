@@ -16,7 +16,7 @@
 	
 </Appenders>
 	<Loggers>
-		<ROOT level="debug">
+		<ROOT level="info">
 			<AppenderRef ref="File"/>
 		</ROOT>
 	</Loggers>

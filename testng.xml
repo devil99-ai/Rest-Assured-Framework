@@ -6,7 +6,7 @@
 </listeners>
   <test thread-count="5" name="UserTest">
     <classes>
-      <!--  --><class name="test.DDTests"/>
+      <class name="test.DDTests"/>
       <class name="test.userTest"/>
     </classes>
   </test> <!-- UserTest -->
